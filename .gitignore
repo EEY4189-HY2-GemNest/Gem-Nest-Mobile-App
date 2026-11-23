@@ -11,8 +11,6 @@
 migrate_working_dir/
 
 # Environment variables - DO NOT COMMIT
-.env
-.env.local
 .env*.local
 
 # IntelliJ related
@@ -47,4 +45,5 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 .env.example
-.env.production
+config.bat
+node_modules
