@@ -46,4 +46,6 @@ app.*.map.json
 /android/app/release
 node_modules
 .env.example
-config.bat
+.env
+.env.local
+.env.production
